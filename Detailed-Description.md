@@ -3,7 +3,7 @@
 
 ## SentiNet
 
-Duygu sözlüğünü yüklemek için
+Ahmet'in Duygu sözlüğünü yüklemek için
 
 	a = SentiNet()
 
